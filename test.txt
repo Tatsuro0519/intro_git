@@ -1,2 +1,4 @@
 git introduction
 test
+- git add
+- git commit
