@@ -1,8 +1,9 @@
-git introduction
-test
-- git add
-- git commit
-
-fuga    
-
-- git status
+# git introduction
+# test
+# - git add
+te - git commit
+te
+teuga    
+te
+te git status
+6
